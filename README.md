@@ -1,4 +1,4 @@
-#IKEA Customer Analytics Dashboard
+### IKEA Customer Analytics Dashboard
 📊 Project Overview
 The IKEA Customer Analytics Dashboard is an end-to-end business intelligence project designed to analyze customer behavior, revenue performance, customer retention, and segmentation.
 The project combines SQL for data cleaning, Python for RFM (Recency, Frequency, Monetary) analysis, and Power BI for interactive dashboard development. The dashboard enables stakeholders to explore customer trends, identify high-value customer segments, monitor churn, and make data-driven business decisions.
